@@ -1,3 +1,4 @@
 pyTelegramBotAPI
+requests
 pillow
 qrcode
